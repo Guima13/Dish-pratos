@@ -1,38 +1,52 @@
-# vue-project
+1º          npm create vue@latest 
 
-This template should help get you started developing with Vue 3 in Vite.
 
-## Recommended IDE Setup
+            # selecionar: Router + Pinia
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
 
-## Recommended Browser Setup
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+2º          Escolher Vue e Pinia
 
-## Customize configuration
 
-See [Vite Configuration Reference](https://vite.dev/config/).
 
-## Project Setup
+3º          cd (Dish-pratos)*
+            npm install
+            npm run dev
 
-```sh
-npm install
-```
 
-### Compile and Hot-Reload for Development
+4º          já dentro abro [src/App.vue] e deixo só:   <template>
+                                                         <router-view />
+                                                       <template>
 
-```sh
-npm run dev
-```
 
-### Compile and Minify for Production
+5º          Na raiz do projeto (onde está o package.json), cria o ficheiro:          db.json(o stor dá)
 
-```sh
-npm run build
-```
+
+
+6º          No package.json, em "scripts", adiciona:  ["json-server": "json-server --watch db.json --port 3000"]
+            
+Depois, no terminal:  npm run json-server  (se der erro ,é a pasta que esta mal colocada [cd note-keeper
+                      npm run json-server])
+           
+
+
+7º      Criar as views
+
+
+
+8º      Configurar o route.js:    src/router/index.js
+
+
+
+9º      Criar api.js
+
+
+
+
+10º      Criar src/stores/menu.js
+
+
+
+11º           Confirmar que o Pinia está ligado ao projeto
+              src/main.js
+
